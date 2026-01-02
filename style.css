@@ -1,0 +1,339 @@
+/* Custom Navigation Styles */
+/* Modern Navy & Teal Color Palette */
+.navbar {
+    background-color:red;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px 0;
+}
+
+.navbar-nav .nav-link {
+    color: #1a237e !important; /* Dark Navy */
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #00838f !important; /* Teal */
+    transform: translateY(-2px);
+}
+
+.btn-book {
+    background-color: #00838f !important; /* Teal */
+    border: none;
+    padding: 8px 20px !important;
+    border-radius: 25px !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-book:hover {
+    background-color: #006064 !important; /* Darker Teal */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 131, 143, 0.2);
+}
+
+/* Optional: Add active state for current page */
+.navbar-nav .nav-link.active {
+    color: #00838f !important;
+    position: relative;
+}
+
+.navbar-nav .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    right: 15px;
+    height: 2px;
+    background-color: #00838f;
+}
+.custom-nav {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    padding: 15px 0;
+}
+
+.custom-nav.scrolled {
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.logo-img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover .logo-img {
+    transform: scale(1.1);
+}
+
+.brand-text {
+    background: linear-gradient(45deg, #2196F3, #00BCD4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    padding: 8px 15px !important;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #2196F3 !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #2196F3;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 70%;
+}
+
+/* Custom Toggle Button */
+.toggle-icon {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #333;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.toggle-icon::before,
+.toggle-icon::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #333;
+    transition: all 0.3s ease;
+}
+
+.toggle-icon::before {
+    transform: translateY(-8px);
+}
+
+.toggle-icon::after {
+    transform: translateY(8px);
+}
+
+.navbar-toggler:not(.collapsed) .toggle-icon {
+    background: transparent;
+}
+
+.navbar-toggler:not(.collapsed) .toggle-icon::before {
+    transform: rotate(45deg);
+}
+
+.navbar-toggler:not(.collapsed) .toggle-icon::after {
+    transform: rotate(-45deg);
+}
+
+/* Dropdown Styles */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.dropdown-menu-animated {
+    animation: dropdownAnimation 0.3s ease;
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background: #f8f9fa;
+    padding-left: 25px;
+}
+
+/* Book Now Button */
+.book-now-btn {
+    padding: 8px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.book-now-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+}
+
+@keyframes dropdownAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        padding: 20px 0;
+    }
+    
+    .nav-item {
+        margin: 5px 0;
+    }
+    
+    .book-now-btn {
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+/* Hero Section Styles */
+.hero {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('IMG_8933.JPG');
+    opacity: 0.1;
+    animation: moveBackground 20s linear infinite;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.typed-text::after {
+    content: '|';
+    animation: blink 1s infinite;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.hero-image-wrapper {
+    position: relative;
+    perspective: 1000px;
+}
+
+.floating-card {
+    position: absolute;
+    background: blue;
+    padding: 25px 25px;
+    margin: 20px 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-card {
+    top: 20%;
+    right: 0;
+}
+
+.bottom-card {
+    bottom: 20%;
+    right: 10%;
+}
+
+.float-animation {
+    animation: float 3s ease-in-out infinite;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    cursor: pointer;
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes moveBackground {
+    0% { background-position: 0 0; }
+    100% { background-position: 100% 100%; }
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+#bookingModal{
+    background-color: #006064;
+    color: #1e3c72;
+    
+}
+
+/* Testimonial Carousel Styles */
+.testimonial-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+/* FAQ Accordion Styles */
+.accordion-button:not(.collapsed) {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
+
+/* Video Modal Styles */
+.modal-dialog.modal-lg {
+    max-width: 800px;
+}

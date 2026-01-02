@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanTech - Your On-Demand Service Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-nav">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="DALL·E 2025-02-15 11.50.24 - A modern and minimalistic logo for 'UrbanTech' closely resembling the UrbanClap (Urban Company) logo. The design should have a sleek, professional loo.webp" style="border-radius: 20%;" "UrbanTech Logo" height="55" class="logo-img">
+                <span class="brand-text ms-2 "><h1 style="font-family:cursor pointer;">UrbanTech</h1></span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="toggle-icon"></span>
+            </button>
+
+            <!-- Nav Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-grid-fill me-1"></i>Services
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#cleaning">Cleaning</a></li>
+                            <li><a class="dropdown-item" href="#repairs">Repairs</a></li>
+                            <li><a class="dropdown-item" href="#beauty">Beauty</a></li>
+                            <li><a class="dropdown-item" href="#plumbing">Plumbing</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#all">View All Services</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">
+                            <i class="bi bi-info-circle-fill me-1"></i>How It Works
+                            
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">
+                            <i class="bi bi-star-fill me-1"></i>Testimonials
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-primary rounded-pill book-now-btn" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                            <i class="bi bi-calendar-check-fill me-1"></i>Book Now
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero position-relative overflow-hidden">
+        <!-- Animated background overlay -->
+        <div class="hero-bg-overlay"></div>
+        
+        <div class="container text-white position-relative">
+            <div class="row min-vh-100 align-items-center">
+                <!-- Left Content -->
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <!-- <span class="badge bg-primary mb-3 animate__animated animate__fadeInDown">Top Rated Services</span> -->
+                        <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInDown">
+                            Your One-Stop Solution for 
+                            <span class="text-primary typed-text"></span>
+                        </h1>
+                        <p class="lead mb-4 animate__animated animate__fadeInUp animate__delay-1s">
+                            Book trusted professionals for all your home needs with our 100% satisfaction guarantee
+                        </p>
+                        <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-2s">
+                            <button class="btn btn-primary btn-lg me-3 rounded-pill" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                                <i class="bi bi-calendar-check me-2"></i>Book a Service
+                            </button>
+                            <button class="btn btn-outline-light btn-lg rounded-pill" data-bs-toggle="modal" data-bs-target="#videoModal">
+                                <i class="bi bi-play-circle me-2"></i>Watch How It Works
+                            </button>
+                        </div>
+                        <!-- Trust Indicators -->
+                        <!-- <div class="trust-indicators mt-5 animate__animated animate__fadeInUp animate__delay-3s">
+                            <div class="d-flex flex-wrap gap-4">
+                                <div class="trust-item">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <span>4.9/5 Rating</span>
+                                </div>
+                                <div class="trust-item">
+                                    <i class="bi bi-shield-check text-success"></i>
+                                    <span>Verified Pros</span>
+                                </div>
+                                <div class="trust-item">
+                                    <i class="bi bi-people-fill text-info"></i>
+                                    <span>50K+ Customers</span>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+                
+                <!-- Right Content -->
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-image-wrapper position-relative">
+                        <img src="IMG_8934.JPG" 
+                             alt="Service Professional" 
+                             class="img-fluid rounded-circle animate__animated animate__zoomIn float-animation">
+                        <!-- Floating Elements -->
+                        <div class="floating-card top-card animate__animated animate__fadeInRight">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            <span>Instant Booking</span>
+                        </div>
+                        <div class="floating-card bottom-card animate__animated animate__fadeInRight animate__delay-1s">
+                            <i class="bi bi-clock-fill text-primary"></i>
+                            <span>24/7 Service</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator animate__animated animate__fadeInUp animate__delay-3s">
+            <span>Scroll Down</span>
+            <i class="bi bi-arrow-down-circle"></i>
+        </div>
+    </section>
+
+    <!-- Add a Search and Filter Section after the Hero -->
+    <section class="search-filter py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="search-box p-3 bg-white rounded shadow-sm">
+                        <div class="row g-2">
+                            <div class="col-md-5">
+                                <input type="text" class="form-control" placeholder="Search services...">
+                            </div>
+                            <div class="col-md-4">
+                                <select class="form-select">
+                                    <option selected>Select Location</option>
+                                    <option>Maninagar</option>
+                                    <option>Kankariya</option>
+                                    <option>Bopal</option>
+                                    <option>Satelite</option>
+                                    <option>Isckon</option>
+                                    <option>Sarkhej</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <button class="btn btn-primary w-100">Search</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Update Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Our Popular Services</h2>
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="category-filters d-flex flex-wrap justify-content-center gap-2">
+                        <button class="btn btn-outline-primary active">All</button>
+                        <button class="btn btn-outline-primary">Cleaning</button>
+                        <button class="btn btn-outline-primary">Repairs</button>
+                        <button class="btn btn-outline-primary">Beauty</button>
+                        <button class="btn btn-outline-primary">Plumbing</button>
+                        <button class="btn btn-outline-primary">Home</button>
+                    </div>
+                </div>
+            </div>
+            <div class="row" id="serviceCards">
+                <!-- Example Service Card -->
+                <div class="col-md-4 mb-4">
+                    <div class="card service-card h-100">
+                        <div class="position-relative">
+                            <img src="IMG_8935.JPG" class="card-img-top" alt="Cleaning">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-2">20% OFF</span>
+                        </div>
+                        
+                        <div class="card-body">
+                            <h5 class="card-title">Home Cleaning</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <span class="ms-1">4.8 (2.5k+ reviews)</span>
+                            </div>
+                            <p class="card-text">Professional home cleaning services starting from $49</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">From $49</span>
+                                <button class="btn btn-outline-primary btn-sm">Book Now</button>
+                            </div>
+                        </div>
+
+                        <div class="position-relative">
+                            <img src="IMG_8936.JPG" class="card-img-top" alt="Cleaning">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-2">20% OFF</span>
+                        </div>
+                        
+                        <div class="card-body">
+                            <h5 class="card-title">Home Cleaning</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <span class="ms-1">4.8 (2.5k+ reviews)</span>
+                            </div>
+                            <p class="card-text">Professional home cleaning services starting from $49</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">From $49</span>
+                                <button class="btn btn-outline-primary btn-sm">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Special Offers Section -->
+    <section class="special-offers py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Special Offers</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 offer-card">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="IMG_8937.JPG" class="img-fluid rounded-start h-100" alt="Special Offer">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title">First-Time Customer Special</h5>
+                                    <p class="card-text">Get 30% off on your first booking!</p>
+                                    <button class="btn btn-primary btn-sm">Claim Offer</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Professional Registration Section -->
+    <section class="become-pro py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2>Join Our Professional Network</h2>
+                    <p class="lead">Are you a service professional? Partner with us and grow your business.</p>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Flexible working hours</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Steady income</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Professional growth</li>
+                    </ul>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#proRegistrationModal">Register as Professional</button>
+                </div>
+                <div class="col-md-6">
+                    <img src="IMG_8938.JPG" class="img-fluid rounded" alt="Join as Professional">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">How It Works</h2>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="how-it-works-item">
+                        <i class="bi bi-search how-it-works-icon mb-3"></i>
+                        <h4>1. Choose a Service</h4>
+                        <p>Browse through our wide range of professional services.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="how-it-works-item">
+                        <i class="bi bi-calendar-check how-it-works-icon mb-3"></i>
+                        <h4>2. Book an Appointment</h4>
+                        <p>Select a convenient date and time for your service.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="how-it-works-item">
+                        <i class="bi bi-hand-thumbs-up how-it-works-icon mb-3"></i>
+                        <h4>3. Enjoy the Service</h4>
+                        <p>Our professionals will arrive and complete the job to your satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">What Our Customers Say</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card text-center">
+                            <img src="customer1.jpg" class="rounded-circle mb-3" alt="Customer 1">
+                            <p class="testimonial-text">"Excellent service! The professional was punctual and did a great job."</p>
+                            <h5 class="customer-name">John Doe</h5>
+                            <div class="rating text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more carousel items -->
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Section -->
+    <!-- <section id="app" class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="mb-4">Get the QuickServe App</h2>
+                    <p class="mb-4">Book services on the go with our mobile app. Available for iOS and Android.</p>
+                    <div class="mb-4">
+                        <a href="#" class="btn btn-light me-2 mb-2">
+                            <i class="bi bi-apple me-2"></i>Download on the App Store
+                        </a>
+                        <a href="#" class="btn btn-light mb-2">
+                            <i class="bi bi-google-play me-2"></i>Get it on Google Play
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="IMG_8937.JPG" alt="QuickServe App" class="img-fluid rounded float-animation">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>QuickServe</h5>
+                    <p>Your trusted partner for home services.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">About Us</a></li>
+                        <li><a href="#" class="text-white">Services</a></li>
+                        <li><a href="#" class="text-white">Careers</a></li>
+                        <li><a href="#" class="text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Connect With Us</h5>
+                    <div class="d-flex">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2023 QuickServe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel">Book a Service</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label for="serviceType" class="form-label">Service Type</label>
+                            <select class="form-select" id="serviceType" required>
+                                <option value="">Select a service</option>
+                                <!-- Service options will be dynamically added here -->
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingDate" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="bookingDate" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingTime" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="bookingTime" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="address" class="form-label">Service Address</label>
+                            <textarea class="form-control" id="address" rows="2" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="instructions" class="form-label">Special Instructions (Optional)</label>
+                            <textarea class="form-control" id="instructions" rows="2"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Preferred Gender of Professional</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" id="any" checked>
+                                <label class="form-check-label" for="any">Any</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" id="male">
+                                <label class="form-check-label" for="male">Male</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" id="female">
+                                <label class="form-check-label" for="female">Female</label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" id="submitBooking">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <!-- <div id="chatWidget" class="chat-widget">
+        <button id="chatToggle" class="chat-toggle">
+            <i class="bi bi-chat-dots"></i>
+        </button>
+        <div id="chatBox" class="chat-box d-none">
+            <div class="chat-header">
+                <h5>QuickServe Support</h5>
+                <button id="chatClose" class="chat-close">&times;</button>
+            </div>
+            <div id="chatMessages" class="chat-messages"></div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="chatSend">Send</button>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Video Modal for How It Works -->
+    <div class="modal fade" id="videoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">How UrbanTech Works</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/your-video-id" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add FAQ Accordion Section -->
+    <section class="faq py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            How do I book a service?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Booking a service is easy! Simply click the "Book Now" button, select your service, preferred date/time, and fill in your details.
+                        </div>
+                    </div>
+                </div>
+                <!-- Add more accordion items for other FAQs -->
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
